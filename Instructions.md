@@ -6,3 +6,6 @@ Instructions are run by recipes when built.
 * [Instruction Modify Material](Instruction-Modify-Material)
 * [Instruction Create Texture](Instruction-Create-Texture)
 * [Instruction Set](Instruction-Set)
+
+# GameObjects
+Instructions related to GameObjects.
