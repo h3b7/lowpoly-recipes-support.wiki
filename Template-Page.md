@@ -3,4 +3,5 @@
 TBD
 
 # Fields
-* **Notes:**
+* **Lock / Unlock**: This disables or enables editing on the element. 
+* **Notes**: All elements have a notes field for recording decisions.
