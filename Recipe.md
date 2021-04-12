@@ -1,5 +1,5 @@
 ![Recipe Icon](Images/IconRecipe_32x32.png)
-# Description
+# Summary
 The Recipe is the root collection of [Instructions](Instructions). 
 
 # Fields
