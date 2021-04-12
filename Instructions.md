@@ -8,7 +8,7 @@ Instructions are run by recipes when built.
 * [Instruction Set](Instruction-Set)
 
 # GameObjects
-Instructions related to GameObjects.
+Instructions related to GameObjects. These require a target GameObject. Use with Instructions like [Process Prefabs At Path](Instruction-Process-Prefabs-At-Path)
 * [GameObject Position In Line](GameObject-Position-In-Line)
 * [GameObject Process Meshes](GameObject-Process-Meshes)
 * [GameObject Purge Inactive](GameObject-Purge-Inactive)
