@@ -1,5 +1,9 @@
-The Recipe is the root collection of instructions. 
+![Recipe Icon](Images/IconRecipe_32x32.png)
 
+# Description
+The Recipe is the root collection of [Instructions](Instructions). 
+
+# Fields
 * Title: A Human readable name for your recipe. **[Note]** Leave blank to use object name.
 * Description: Use this space to add a useful description of what your recipe does.
 * Requirements: A list of requirements that must be met before the Recipe can be built.
