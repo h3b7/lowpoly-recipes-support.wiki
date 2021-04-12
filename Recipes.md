@@ -7,3 +7,5 @@ Recipes are constructed from reusable ScriptableObjects. These all inherit from 
 * **Notes**: All elements have a notes field for recording decisions.
 
 **[Note]** Most Lists are reorderable by drag and drop.
+
+The [Recipe](Recipe) is the root object and is what lists the instructions to run.
