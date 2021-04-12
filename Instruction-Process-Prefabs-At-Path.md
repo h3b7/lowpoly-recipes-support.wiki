@@ -1,3 +1,4 @@
+![Icon](Images/IconInstructions_32x32.png)
 # Summary
 Loads prefabs at the specified path into the current scene.
 
