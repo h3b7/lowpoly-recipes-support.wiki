@@ -1,4 +1,4 @@
-# Description
+# Summary
 Instructions are run by recipes when built.
 
 # Instructions
@@ -9,3 +9,6 @@ Instructions are run by recipes when built.
 
 # GameObjects
 Instructions related to GameObjects.
+
+***
+[Home](Home) - [Recipes](Recipes)
