@@ -7,7 +7,7 @@ Loads prefabs at the specified path into the current scene.
 * **Notes**: All elements have a notes field for recording decisions.
 * **Path:** Path to a folder with prefabs. 
 * **Include Sub Folders:** Should sub-folders be searched for Prefabs to load.
-* **How To Process:** Should named entries be exclude or exclusively include.
+* **How To Process:** Should named entries be excluded or exclusively included.
 * **Named Prefabs:** provide a list of names to either include or exclude. This field supports regular expressions and wild-cards at the start and end.
 * **Instructions:** A list of [Instructions](Instructions) to run for each prefab loaded
 
