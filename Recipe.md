@@ -8,9 +8,12 @@ The Recipe is the root collection of [Instructions](Instructions).
 * **Title:** A Human readable name for your recipe. **[Note]** Leave blank to use object name.
 * **Description:** Use this space to add a useful description of what your recipe does.
 * **Requirements:** A list of [Requirements](Requirements) that must be met before the Recipe can be built.
-* **Instructions:** A list of [Instructions](Instructions) to run.
 * **Output Path:** The output path for any new assets.
 * **Meshes Folder:** The sub-folder for any Mesh assets.
 * **Prefabs Folder:** The sub-folder for any Prefab assets.
 * **Materials Folder:** The sub-folder for any Material assets.
 * **Textures Folder:** The sub-folder for any Texture assets.
+* **Instructions:** A list of [Instructions](Instructions) to run.
+
+# Tools
+* **Build**: Build the Recipe
