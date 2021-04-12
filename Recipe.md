@@ -17,3 +17,6 @@ The Recipe is the root collection of [Instructions](Instructions).
 
 # Tools
 * **Build**: Build the Recipe
+
+***
+[Home](Home) - [Recipes](Recipes)
