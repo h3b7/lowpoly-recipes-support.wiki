@@ -1,3 +1,4 @@
+![Icon](Images/IconInstructions_32x32.png)
 # Summary
 Modify A material.
 
