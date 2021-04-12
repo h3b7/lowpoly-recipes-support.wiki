@@ -1,7 +1,9 @@
-# Description
+# Summary
 Loads prefabs at the specified path into the current scene.
 
 # Fields
+* **Lock / Unlock**: This disables or enables editing on the element. 
+* **Notes**: All elements have a notes field for recording decisions.
 * **Path:** Path to a folder with prefabs. 
 * **Include Sub Folders:** Should sub-folders be searched for Prefabs to load.
 * **Named Prefabs:** provide a list of names to either. This field supports regular expressions and wild-cards at the start and end.
@@ -9,3 +11,6 @@ Loads prefabs at the specified path into the current scene.
 
 **[Note]** If the list of names is empty and How To Process is set to Include then nothing will pass. 
 Instructions: Prefab instruction to run on each loaded prefab.
+
+***
+[Home](Home) - [Recipes](Recipes) - [Instructions](Instructions)
