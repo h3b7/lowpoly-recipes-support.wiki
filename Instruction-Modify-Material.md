@@ -1,8 +1,8 @@
-# Description
+# Summary
 Modify A material.
 
 # Fields
-* **Name:** 
+* **Name:** The material to modify
 * **Modify Albedo Color:** 
 * **Albedo Color:** 
 * **Modify Emission:** 
@@ -13,3 +13,6 @@ Modify A material.
 * **Tiling:** 
 * **Modify Offset:** 
 * **Offset:** 
+
+***
+[Home](Home) - [Recipes](Recipes) - [Instructions](Instructions)
