@@ -12,5 +12,8 @@ Creates a new Texture in the (Recipe's)[Recipe] Texture folder.
 * **Create Feature Set**: If checked creates a new (Texture Feature Set)[Texture-Feature-Set] in the (Recipe's)[Recipe] Texture folder.
 * **Instructions**: A list of features that make up the texture.
 
+# Tools
+* **Clear All**: Removes all Features from the Instructions list
+
 ***
 [Home](Home) - [Recipes](Recipes) - [Instructions](Instructions)
