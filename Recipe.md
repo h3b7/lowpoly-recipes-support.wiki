@@ -3,7 +3,8 @@
 The Recipe is the root collection of [Instructions](Instructions). 
 
 # Fields
-* **Notes:**
+* **Lock / Unlock**: This disables or enables editing on the element. 
+* **Notes**: All elements have a notes field for recording decisions.
 * **Title:** A Human readable name for your recipe. **[Note]** Leave blank to use object name.
 * **Description:** Use this space to add a useful description of what your recipe does.
 * **Requirements:** A list of [Requirements](Requirements) that must be met before the Recipe can be built.
