@@ -1,3 +1,5 @@
 * [Home](Home)
+* [Recipes](Recipes)
 * [Instructions](Instructions)
+* [Requirements](Requirements)
 * [API](API)
