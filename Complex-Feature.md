@@ -9,7 +9,7 @@ Used by the [Texture Builder](Instruction-Create-Texture).
 * **Notes:** All elements have a notes field for recording decisions.
 * **Sub Features:** The child Features that make up this Feature.
 * **Sub Features.Name:** The name of the child Feature.
-* **Sub Features.Feature:** The Feature to draw at the supplied position. **{Note]** Nested Complex Features will be ignored.
+* **Sub Features.Feature:** The Feature to draw at the supplied position. **[Note]** Nested Complex Features will be ignored.
 * **Sub Features.Position:** The position in pixels of the child Feature within this Feature.
 
 ***
