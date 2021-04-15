@@ -1,4 +1,4 @@
-![Icon](Images/IconExtractors_32x32.png)
+![Icon](Images/IconRed_32x32.png)
 # Summary
 Creates a line of colored blocks.
 
