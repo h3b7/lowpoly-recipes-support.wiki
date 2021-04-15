@@ -2,6 +2,6 @@
 * [Recipes](Recipes)
 * [Instructions](Instructions)
 * [Meshes](Meshes)
-* [Textures](Textures)
+* [Texture Feature Set](Texture-Feature-Set)
 * [Requirements](Requirements)
 * [API](API)
