@@ -1,6 +1,6 @@
 ![Icon](Images/IconRed_32x32.png)
 # Summary
-Draw a set of Features at pre defined positions relative to each other.
+Draw a set of Features at pre-defined positions relative to each other.
 
 Used by the [Texture Builder](Instruction-Create-Texture).
 
