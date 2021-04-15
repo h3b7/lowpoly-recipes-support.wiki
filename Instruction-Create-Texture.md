@@ -10,7 +10,7 @@ Use this Instruction to create a swatch texture. The features represent elements
 * **Width**: The width of the texture.
 * **Height**: The height of the texture.
 * **Create Material**: If checked creates a new Material in the (Recipe's)[Recipe] Material folder.
-* **Create Feature Set**: If checked creates a new (Texture Feature Set)[Texture-Feature-Set] in the (Recipe's)[Recipe] Texture folder.
+* **Create Feature Set**: If checked creates a new [Texture Feature Set](Texture-Feature-Set) in the (Recipe's)[Recipe] Texture folder.
 * **Features**: A list of features that make up the texture.
 
 # Features
