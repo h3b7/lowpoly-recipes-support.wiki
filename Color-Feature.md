@@ -1,6 +1,6 @@
 ![Icon](Images/IconRed_32x32.png)
 # Summary
-Creates a line of colored blocks.
+Creates a line of colored blocks. Used by the [Texture Builder](Instruction-Create-Texture).
 
 # Fields
 * **Lock / Unlock:** This disables or enables editing on the element. 
