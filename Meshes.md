@@ -14,7 +14,7 @@ These processors are used to extract Sub-Meshes.
 * [Mesh Axis Extractor](Mesh-Axis-Extractor)
 * [Mesh Bone Weight Extractor](Mesh-Bone-Weight-Extractor)
 * [Mesh Leftover Extractor](Mesh-Leftover-Extractor)
-* [Mesh Merge Extractor"](Mesh-Merge-Extractor)
+* [Mesh Merge Extractor](Mesh-Merge-Extractor)
 * [Mesh Spatial Extractor](Mesh-Spatial-Extractor)
 * [Mesh UV Extractor](Mesh-UV-Extractor)
 
