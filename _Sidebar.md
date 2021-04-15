@@ -2,6 +2,7 @@
 * [Recipes](Recipes)
 * [Instructions](Instructions)
 * [Meshes](Meshes)
+* [Texture Builder](Instruction-Create-Texture)
 * [Texture Feature Set](Texture-Feature-Set)
 * [Requirements](Requirements)
 * [API](API)
