@@ -1,6 +1,6 @@
 ![Icon](Images/IconPrefab_32x32.png)
 # Summary
-TBD
+Under construction...
 
 # Fields
 * **Lock / Unlock:** This disables or enables editing on the element. 
