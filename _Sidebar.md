@@ -1,5 +1,7 @@
 * [Home](Home)
 * [Recipes](Recipes)
 * [Instructions](Instructions)
+* [Meshes](Meshes)
+* [Textures](Textures)
 * [Requirements](Requirements)
 * [API](API)
