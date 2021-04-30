@@ -7,8 +7,8 @@ A recipe runs a set of [Instructions](Instructions). Some instruction are genera
 
 Elements are color coded to indicate their function:
 * ![Recipe Icon](Images/IconRecipe_32x32.png) [Recipes](Recipe)
-* ![Icon](Images/IconInstructions_32x32.png) General [Instructions](Instructions)
 * ![Icon](Images/IconRequirement_32x32.png) [Requirements](Requirements)
+* ![Icon](Images/IconInstructions_32x32.png) General [Instructions](Instructions)
 * ![Icon](Images/IconPrefab_32x32.png) GameObject [Instructions](Instructions)
 * ![Icon](Images/IconExtractors_32x32.png) [Mesh Instructions](Meshes)
 
