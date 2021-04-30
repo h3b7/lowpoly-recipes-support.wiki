@@ -1,5 +1,5 @@
 # Anatomy of a Recipe
-[Recipes](Recipe) and their components ([Instructions](Instructions), [Requirements](Requirements), etc) are derived from from ScriptableObjects. 
+[Recipes](Recipe) and their components ([Instructions](Instructions), [Requirements](Requirements), etc) are derived from ScriptableObjects. 
 
 A recipe runs a set of [Instructions](Instructions). Some instruction are general others require a target GameObject via an Instruction such as [Process Prefabs](Instruction-Process-Prefabs).
 
