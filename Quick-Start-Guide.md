@@ -1,7 +1,7 @@
 # Anatomy of a Recipe
 [Recipes](Recipe) and their components ([Instructions](Instructions), [Requirements](Requirements), etc) are derived from ScriptableObjects. 
 
-A recipe runs a set of [Instructions](Instructions). Some instruction are general others require a target GameObject via an Instruction such as [Process Prefabs](Instruction-Process-Prefabs).
+A recipe runs a set of [Instructions](Instructions). Some instructions are general others require a target GameObject via an Instruction such as [Process Prefabs](Instruction-Process-Prefabs).
 
 Elements are color coded to indicate their function:
 * ![Recipe Icon](Images/IconRecipe_32x32.png) [Recipes](Recipe)
