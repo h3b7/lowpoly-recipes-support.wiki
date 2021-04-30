@@ -9,6 +9,7 @@ Elements are color coded to indicate their function:
 * ![Icon](Images/IconInstructions_32x32.png) General [Instructions](Instructions)
 * ![Icon](Images/IconPrefab_32x32.png) GameObject [Instructions](Instructions)
 * ![Icon](Images/IconExtractors_32x32.png) [Mesh Instructions](Meshes)
+* ![Icon](Images/IconRed_32x32.png) Texture Operations
 
 All these elements are created via Unity's _Create_ menu.   
 
