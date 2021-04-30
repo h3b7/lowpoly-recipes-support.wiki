@@ -1,4 +1,4 @@
-Welcome to the recipes-for-unity-support wiki!
+Welcome to the wiki!
 
 Read the [Quick Start Guide](Quick-Start-Guide) page for an introduction.
 
