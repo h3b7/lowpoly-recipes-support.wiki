@@ -21,6 +21,7 @@ All Elements share some common features:
 * **Tools** Some Elements have tools at the bottom of their Inspector window. These are usually only available when the Element is unlocked.
 
 # A Simple Recipe
+This Recipe will separate the Leaves and Trunk from a tree Model. The result will be saved with a new prefab.
 1. This Recipe will use the Free asset [POLYGON Starter Pack](https://assetstore.unity.com/packages/3d/props/polygon-starter-pack-156819) by Synty Studios.  Start by ensuring it is installed.
 2. Create a folder called A Simple Recipe
 3. Create a [Recipe](Recipe) via the Create menu Recipes/Recipe
