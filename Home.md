@@ -6,3 +6,4 @@ Read the [Quick Start Guide](Quick-Start-Guide) page for an introduction.
 * [Instructions](Instructions)
 * [Requirements](Requirements)
 * [API](API)
+* [Worked Examples](Worked-Examples)
