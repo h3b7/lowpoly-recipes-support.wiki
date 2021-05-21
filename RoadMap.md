@@ -1,15 +1,8 @@
 # Summary
 This is the current plan for development.
 
-# Sprint 17: Visual Node Inspector
-[Plan](https://github.com/h3b7/lowpoly-recipes-support/milestone/1)
-
-* Add a Visual Node inspector
-* Create new Instructions when adding to Array.
-* Undo when removing instructions.
-
-# Sprint 18: More Instructions
-[Plan](https://github.com/h3b7/lowpoly-recipes-support/milestone/2)
+* [Sprint 17: Visual Node Inspector](https://github.com/h3b7/lowpoly-recipes-support/milestone/1)
+* [Sprint 18: More Instructions](https://github.com/h3b7/lowpoly-recipes-support/milestone/2)
 
 
 ***
